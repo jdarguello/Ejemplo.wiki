@@ -3,6 +3,9 @@ Bienvenido a Ecommerce cuero: Se va ofrecer diferentes productos derivados de cu
 ## Tabla de contenido
 
 1. Usuarios
-1.1. Administradores
-1.2. Clientes
-2. Productos.
+
+    1.1. Administradores
+    
+    1.2. Clientes
+
+ 2. Productos.
